@@ -32,4 +32,4 @@ TaskTracker
 * 等量划分所在节点的资源为slot，分为mapslot和reduceslot，分别用来运行map任务和reduce任务
 
 ### Mapreduce任务工作流程
-
+![](https://cshihong.github.io/2018/05/11/MapReduce%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B.png)
